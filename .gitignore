@@ -1,0 +1,22 @@
+# Archivo para ignorar archivos y directorios en Git
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+.mypy_cache/
+
+# Archivos de Python compilados y caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de IDEs
+.idea/
+.vscode/
